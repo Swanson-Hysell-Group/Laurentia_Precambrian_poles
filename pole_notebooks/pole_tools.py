@@ -1687,13 +1687,18 @@ def compilation_kent_pole(pole_mean, study_lon, study_lat, random_seed=1,
         default ``n = 10000`` gives the documented ``n * n_fish`` = 1,000,000
         resampled mean poles (about a minute per pole), and repeat runs agree to
         a few hundredths of a degree. ``random_seed`` is fixed regardless so the
-        committed table is exactly reproducible.
+        committed table is exactly reproducible. This wrapper passes
+        ``n = 10000`` unless ``n`` is given, because the PmagPy default is
+        ``n = 1000``.
     """
     plon, plat = pole_mean['dec'], pole_mean['inc']
     if map_central_longitude is None:
         map_central_longitude = plon
     if map_central_latitude is None:
         map_central_latitude = plat
+    # 10,000 draws of f (1,000,000 resampled mean poles), as in the committed
+    # Kent summaries. Set here because the PmagPy default is n = 1000.
+    kwargs.setdefault('n', 10000)
     kent = ipmag.find_compilation_kent(
         plon, plat, pole_mean['alpha95'], study_lon % 360, study_lat,
         map_central_longitude=map_central_longitude,
