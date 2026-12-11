@@ -84,33 +84,33 @@ Poles that are excluded are judged not to be reliable for reconstruction. There 
 | Laurentia | Wharton Group | 1756 | A | 261.5 | 63.6 | 277.0 | 9.2 | 11.4 | 51.6 | Raub et al. (2027) | – |
 | Laurentia | [NE trending ECMB Diabase Dykes](pole_notebooks/1779_East_Central_Minnesota_Batholith.ipynb) | 1779 | A | 265.8 | 45.5 | 265.8 | 20.5 | 4.5 | 63.7 | Swanson-Hysell et al. (2021) | [20710](https://earthref.org/MagIC/20710) |
 | Laurentia | Dubawnt Group | 1796 | B | 265.6 | 64.1 | 277.0 | 7.0 | 8.0 | – | Park et al. (1973) | – |
-| Laurentia-Rae | Martin Group | 1818 | B | 251.4 | 59.6 | 288.0 | -9.0 | 8.5 | – | Evans and Bingham (1973) | – |
-| Laurentia-Rae | Sparrow Dykes | 1827 | B | 250.2 | 61.6 | 291.0 | 12.0 | 7.9 | – | McGlynn et al. (1974) | – |
-| Laurentia-Trans-Hudson orogen | Boot-Phantom Pluton | 1838 | B | 258.1 | 54.7 | 279.4 | 62.4 | 7.9 | 73.1 | Symons and Mackay (1999) | – |
+| Laurentia-Rae | Martin Group | 1818 | B | 251.4 | 59.6 | 288.0 | -9.0 | 8.5 | – | Evans and Bingham (1973) | [17840](https://earthref.org/MagIC/17840) |
+| Laurentia-Rae | Sparrow Dykes | 1827 | B | 250.2 | 61.6 | 291.0 | 12.0 | 7.9 | – | McGlynn et al. (1974) | [17747](https://earthref.org/MagIC/17747) |
+| Laurentia-Trans-Hudson orogen | Boot-Phantom Pluton | 1838 | B | 258.1 | 54.7 | 279.4 | 62.4 | 7.9 | 73.1 | Symons and Mackay (1999) | [18331](https://earthref.org/MagIC/18331) |
 | Laurentia-Slave | MEAN Pearson A/Peninsular sill/Kilohigok basin sill | 1870 | A | 250.0 | 65.0 | 269.0 | -22.0 | 6.0 | – | Mitchell et al. (2010) | – |
-| Laurentia-Superior | MEAN Haig/Flaherty/Sutton | 1870 | B | 279.0 | 56.0 | 245.8 | 1.0 | 3.9 | 40.3 | Luleå Working Group Mean (2009) | – |
-| Laurentia-Slave | Takiyuak Formation | 1876 | B | 246.9 | 66.1 | 249.0 | -13.0 | 8.0 | – | Irving and McGlynn (1979) | – |
-| Laurentia-Slave | Douglas Peninsula Formation, Pethei Group | 1876 | B | 249.7 | 62.8 | 258.0 | -18.0 | 14.2 | – | Irving and McGlynn (1979) | – |
+| Laurentia-Superior | MEAN Haig/Flaherty/Sutton | 1870 | B | 279.0 | 56.0 | 245.8 | 1.0 | 3.9 | 40.3 | Luleå NPW mean (Evans et al. (2021) | – |
+| Laurentia-Slave | Takiyuak Formation | 1876 | B | 246.9 | 66.1 | 249.0 | -13.0 | 8.0 | – | Irving and McGlynn (1979) | [18973](https://earthref.org/MagIC/18973) |
+| Laurentia-Slave | Douglas Peninsula Formation, Pethei Group | 1876 | B | 249.7 | 62.8 | 258.0 | -18.0 | 14.2 | – | Irving and McGlynn (1979) | [18973](https://earthref.org/MagIC/18973) |
+| Laurentia-Superior(West) | Molson B+C2 dykes | 1881 | A | 262.0 | 55.0 | 218.0 | 28.9 | 3.8 | 47.6 | Evans and Halls (2010) | – |
 | Laurentia-Slave | MEAN Kahochella, Peacock Hills | 1882 | B | 250.0 | 65.0 | 285.0 | -12.0 | 7.0 | – | Mitchell et al. (2010) | – |
-| Laurentia-Superior(West) | Molson B+C2 dykes | 1885 | A | 262.0 | 55.0 | 218.0 | 28.9 | 3.8 | 47.6 | Evans and Halls (2010) | – |
 | Laurentia-Slave | Ghost dykes | 1887 | A | 244.6 | 62.6 | 254.0 | 2.0 | 6.0 | – | Buchan et al. (2016) | – |
 | Laurentia-Slave | MEAN Seton/Akaitcho/Mara | 1889 | B | 250.0 | 65.0 | 260.0 | -6.0 | 4.0 | – | Mitchell et al. (2010) | – |
 | Laurentia-Wyoming | Sourdough mafic dike swarm | 1899 | A | 251.7 | 44.7 | 292.0 | 49.2 | 8.1 | – | Kilian et al. (2016) | – |
-| Laurentia-Rae | Clearwater Anorthosite | 1917 | B | 251.6 | 57.1 | 311.8 | 6.5 | 2.9 | – | Halls and Hanes (1999) | – |
+| Laurentia-Rae | Clearwater Anorthosite | 1917 | B | 251.6 | 57.1 | 311.8 | 6.5 | 2.9 | – | Halls and Hanes (1999) | [13196](https://earthref.org/MagIC/13196) |
 | Laurentia-Slave | Rifle (Western River) Formation | 1963 | B | 252.9 | 65.9 | 341.0 | 14.0 | 7.7 | – | Evans and Hoye (1981) | – |
 | Laurentia-Superior(East) | Minto dykes | 1998 | B | 284.4 | 56.0 | 171.2 | 31.4 | 12.4 | – | Hamilton et al. (2016) | – |
 | Laurentia-Slave | Lac de Gras dykes | 2027 | A | 249.6 | 64.4 | 267.9 | 11.8 | 7.1 | – | Buchan et al. (2009) | – |
-| Laurentia-Greenland-Nain | Kangamiut Dykes | 2041 | B | 307.0 | 66.0 | 273.8 | 17.1 | 2.7 | – | Fahrig and Bridgwater (1976) | – |
+| Laurentia-Greenland-Nain | Kangamiut Dykes | 2041 | B | 307.0 | 66.0 | 273.8 | 17.1 | 2.7 | – | Fahrig and Bridgwater (1976) | [15598](https://earthref.org/MagIC/15598) |
 | Laurentia-Superior(East) | Lac Esprit dykes | 2069 | A | 282.0 | 53.0 | 170.5 | 62.0 | 6.4 | – | Evans and Halls (2010) | – |
 | Laurentia-Superior(West) | Fort Frances dykes | 2077 | A | 266.0 | 48.0 | 184.6 | 42.8 | 6.1 | 33.6 | Evans and Halls (2010) | – |
 | Laurentia-Superior(West) | Cauchon Lake dykes | 2091 | A | 263.0 | 56.0 | 180.9 | 53.8 | 7.7 | 37.5 | Evans and Halls (2010) | – |
 | Laurentia-Superior(West) | Marathan R dykes | 2106 | A | 275.0 | 49.0 | 182.2 | 55.1 | 7.5 | 38.8 | Halls et al. (2008) | – |
-| Laurentia-Slave | Indin dykes | 2126 | A | 245.5 | 62.5 | 284.7 | 40.3 | 8.0 | – | Liu et al. (2024) | – |
+| Laurentia-Slave | Indin dykes | 2126 | A | 245.5 | 62.5 | 284.7 | 40.3 | 8.0 | – | Liu et al. (2024) | [20191](https://earthref.org/MagIC/20191) |
 | Laurentia-Superior(West) | Marathon N dykes | 2126 | A | 275.0 | 49.0 | 198.2 | 45.4 | 7.7 | 43.3 | Halls et al. (2008) | – |
 | Laurentia-Wyoming | Rabbit Creek, Powder River and South Path Dykes | 2160 | A | 252.8 | 43.9 | 339.2 | 65.5 | 7.6 | – | Kilian et al. (2015) | – |
 | Laurentia-Superior(East) | Biscotasing dykes | 2170 | A | 280.0 | 48.0 | 223.9 | 26.0 | 7.0 | – | Evans and Halls (2010) | – |
 | Laurentia-Slave | Dogrib dykes | 2193 | A | 245.5 | 62.5 | 315.0 | -31.0 | 7.0 | – | Mitchell et al. (2014) | – |
-| Laurentia-Superior(East) | Senneterre dykes | 2216 | A | 283.0 | 49.0 | 284.3 | -15.3 | 6.0 | – | Buchan et al. (1993) | – |
+| Laurentia-Superior(East) | Senneterre dykes | 2216 | A | 283.0 | 49.0 | 284.3 | -15.3 | 6.0 | – | Buchan et al. (1993) | [17995](https://earthref.org/MagIC/17995) |
 | Laurentia-Superior(East) | Nipissing N1 mean | 2217 | A | 279.0 | 47.0 | 272.0 | -17.0 | 10.0 | – | Buchan et al. (2000) | – |
 | Laurentia-Slave | Malley dykes | 2231 | A | 249.8 | 64.2 | 310.0 | -50.8 | 6.7 | – | Buchan et al. (2012) | – |
 | Laurentia-Superior(East) | Matachewan N dykes | 2446 | A | 278.0 | 48.0 | 239.5 | -52.3 | 2.4 | – | Evans and Halls (2010) | – |
@@ -118,7 +118,7 @@ Poles that are excluded are judged not to be reliable for reconstruction. There 
 | Laurentia-Wyoming | Elbow Creek dikes | 2480 | A | 250.0 | 45.4 | 275.3 | 2.0 | 10.2 | – | Ding et al. (2024) | – |
 | Laurentia-Superior(East) | Ptarmigan dykes | 2505 | B | 287.0 | 54.0 | 213.0 | -45.3 | 13.8 | – | Evans and Halls (2010) | – |
 | Laurentia-Slave | Defeat Suite granitoids | 2625 | B | 245.5 | 62.5 | 64.0 | -1.0 | 15.0 | – | Mitchell et al. (2014) | – |
-| Laurentia-Superior(East) | Otto Stock Dykes and Aureole | 2680 | B | 279.9 | 48.0 | 227.0 | 69.0 | 4.8 | – | Pullaiah and Irving (1975) | – |
+| Laurentia-Superior(East) | Otto Stock Dykes and Aureole | 2680 | B | 279.9 | 48.0 | 227.0 | 69.0 | 4.8 | – | Pullaiah and Irving (1975) | [18277](https://earthref.org/MagIC/18277) |
 | Laurentia-Wyoming | Stillwater Complex - C2 | 2709 | A | 249.2 | 45.2 | 335.8 | -83.6 | 4.1 | – | Selkin et al. (2008) | – |
 
 <!-- POLE_TABLE_END -->
