@@ -194,7 +194,7 @@ WORKBOOK_CORRECTIONS = {
 SUPERSEDING_RESULTS = {
     "Indin dykes": {
         "SLONG": (245.6, 245.5),
-        "B": (18, 20),
+        "B": (18, 20),  # Table S1 has 16; update_older_poles.py adopts it (12/18/2026)
         "DEC": (300, 116.7),
         "INC": (-70, 71.7),
         "INCf": (-70, 71.7),

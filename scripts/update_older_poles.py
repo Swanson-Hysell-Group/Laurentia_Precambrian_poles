@@ -58,10 +58,10 @@ KEEP = {
     # The nine-dyke pole of Hamilton et al. (2016), adopted 11/24/2026; Table
     # S1 carries the Evans and Halls (2010) recalculation.
     'Minto dykes': 'all',
-    # The tabulated pole is the 20-dyke mean of Liu et al. (2024, Table 3);
-    # B = 16 in Table S1 is the count of their southeast-and-down subset,
-    # whose pole differs (39.9 N, 284.4 E, A95 9.4).
-    'Indin dykes': ['B'],
+    # Indin dykes: B = 20 was kept here until 12/18/2026. Nick (12/18/2026):
+    # Dave Evans's B = 16 in Table S1 is his deliberate call (he is a co-author
+    # of Liu et al., 2024), so it is adopted. The pole and direction are
+    # unchanged: the 20-dyke mean of Liu et al. (2024, Table 3).
 }
 
 MAGIC_ID_KINDS = {'modern', 'legacy GPMDB load', 'private',
